@@ -1,0 +1,118 @@
+{
+  "config": {
+    "$schema": "https://openapi.vercel.sh/vercel.json",
+    "framework": null,
+    "cleanUrls": true,
+    "trailingSlash": true,
+    "redirects": [
+      {
+        "source": "/:path*",
+        "has": [
+          {
+            "type": "host",
+            "value": "houstondumpsterrentalco.shop"
+          }
+        ],
+        "destination": "https://houstondumpsterrental.shop/:path*",
+        "permanent": true
+      },
+      {
+        "source": "/:path*",
+        "has": [
+          {
+            "type": "host",
+            "value": "www.houstondumpsterrentalco.shop"
+          }
+        ],
+        "destination": "https://houstondumpsterrental.shop/:path*",
+        "permanent": true
+      },
+      {
+        "source": "/:path*",
+        "has": [
+          {
+            "type": "host",
+            "value": "www.houstondumpsterrental.shop"
+          }
+        ],
+        "destination": "https://houstondumpsterrental.shop/:path*",
+        "permanent": true
+      }
+    ],
+    "rewrites": [
+      {
+        "source": "/booking",
+        "destination": "/booking.html"
+      }
+    ],
+    "functions": {
+      "api/booking.mjs": {
+        "maxDuration": 30
+      }
+    }
+  },
+  "domains": [
+    {
+      "name": "www.houstondumpsterrental.shop",
+      "apexName": "houstondumpsterrental.shop",
+      "redirect": "houstondumpsterrental.shop",
+      "redirectStatusCode": 308,
+      "verified": true
+    },
+    {
+      "name": "houstondumpsterrental.shop",
+      "apexName": "houstondumpsterrental.shop",
+      "redirect": null,
+      "redirectStatusCode": null,
+      "verified": true
+    },
+    {
+      "name": "www.houstondumpsterrentalco.shop",
+      "apexName": "houstondumpsterrentalco.shop",
+      "redirect": "houstondumpsterrental.shop",
+      "redirectStatusCode": 308,
+      "verified": true
+    },
+    {
+      "name": "houstondumpsterrentalco.shop",
+      "apexName": "houstondumpsterrentalco.shop",
+      "redirect": "houstondumpsterrental.shop",
+      "redirectStatusCode": 308,
+      "verified": true
+    }
+  ],
+  "files": [
+    "/PHOTO-PACK-SOURCES.txt",
+    "/areas/cypress/index.html",
+    "/areas/index.html",
+    "/areas/katy/index.html",
+    "/areas/montrose/index.html",
+    "/areas/pearland/index.html",
+    "/areas/spring/index.html",
+    "/areas/sugar-land/index.html",
+    "/areas/the-heights/index.html",
+    "/areas/the-woodlands/index.html",
+    "/assets/container.svg",
+    "/assets/hero-dumpster.mp4",
+    "/assets/hero-poster.jpg",
+    "/assets/logo.svg",
+    "/booking.css",
+    "/booking.html",
+    "/booking.js",
+    "/commercial-dumpster-rental/index.html",
+    "/construction-dumpster-rental/index.html",
+    "/dumpster-sizes/index.html",
+    "/index.html",
+    "/residential-dumpster-rental/index.html",
+    "/robots.txt",
+    "/roll-off-dumpster-rental/index.html",
+    "/roofing-dumpster-rental/index.html",
+    "/services/index.html",
+    "/site-map/index.html",
+    "/site.js",
+    "/sitemap.css",
+    "/sitemap.xml",
+    "/sitemaps.xml",
+    "/style.css"
+  ]
+}

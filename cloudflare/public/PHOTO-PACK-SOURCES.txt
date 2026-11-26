@@ -1,0 +1,16 @@
+Houston Dumpster Rental — image pack
+
+logo.png: exact website SVG mark rendered to 1200x1200 PNG, preserving geometry and colors. Original mark: https://houstondumpsterrentalco.shop/assets/logo.svg
+
+cover-photo.jpg: Jan van der Wolf, Rusty Blue Industrial Container Against Metal Wall. 16:9 crop downloaded through Pexels image CDN.
+https://www.pexels.com/photo/rusty-blue-industrial-container-against-metal-wall-33842119/
+
+01-construction-debris.jpg: Mathias Reding, Industrial Trash Container.
+https://www.pexels.com/photo/industrial-trash-container-9669805/
+
+02-cardboard-cleanout.jpg: Brown Cardboard Box in a Cart.
+https://www.pexels.com/photo/brown-cardboard-box-in-a-cart-7350056/
+
+Photo license: https://www.pexels.com/license/
+Downloaded and visually checked October 25, 2026.
+The photographs are licensed stock illustrations of dumpster and debris subjects. They do not document this business's equipment, staff, premises, Houston location, or completed jobs. Do not label them as photographs of the business's actual work.
