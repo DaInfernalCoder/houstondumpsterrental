@@ -1,6 +1,6 @@
 Houston Dumpster Rental — image pack
 
-logo.png: exact website SVG mark rendered to 1200x1200 PNG, preserving geometry and colors. Original mark: https://houstondumpsterrentalco.shop/assets/logo.svg
+logo.png: exact website SVG mark rendered to 1200x1200 PNG, preserving geometry and colors. Original mark: https://houstondumpsterrental.shop/assets/logo.svg
 
 cover-photo.jpg: Jan van der Wolf, Rusty Blue Industrial Container Against Metal Wall. 16:9 crop downloaded through Pexels image CDN.
 https://www.pexels.com/photo/rusty-blue-industrial-container-against-metal-wall-33842119/

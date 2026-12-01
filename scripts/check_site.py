@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
 import json,re,xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
-BASE='https://houstondumpsterrentalco.shop'
+BASE='https://houstondumpsterrental.shop'
 class Parse(HTMLParser):
  def __init__(self):super().__init__();self.tags=[];self.active=False;self.raw='';self.schemas=[]
  def handle_starttag(self,t,a):

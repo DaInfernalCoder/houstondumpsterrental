@@ -3,7 +3,7 @@
 from pathlib import Path
 import json,html,re
 ROOT=Path(__file__).resolve().parents[1]
-BASE='https://houstondumpsterrentalco.shop'
+BASE='https://houstondumpsterrental.shop'
 PHONE='+13466602743'
 DATA=json.loads((ROOT/'content.json').read_text())
 SERVICES=[d for d in DATA if d['kind']=='service']

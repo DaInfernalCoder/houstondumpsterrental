@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://houstondumpsterrentalco.shop/sitemap.xml
+Sitemap: https://houstondumpsterrental.shop/sitemap.xml
