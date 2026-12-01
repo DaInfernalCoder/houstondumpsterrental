@@ -1,118 +1,168 @@
 {
-  "config": {
-    "$schema": "https://openapi.vercel.sh/vercel.json",
-    "framework": null,
-    "cleanUrls": true,
-    "trailingSlash": true,
-    "redirects": [
-      {
-        "source": "/:path*",
-        "has": [
-          {
-            "type": "host",
-            "value": "houstondumpsterrentalco.shop"
-          }
-        ],
-        "destination": "https://houstondumpsterrental.shop/:path*",
-        "permanent": true
-      },
-      {
-        "source": "/:path*",
-        "has": [
-          {
-            "type": "host",
-            "value": "www.houstondumpsterrentalco.shop"
-          }
-        ],
-        "destination": "https://houstondumpsterrental.shop/:path*",
-        "permanent": true
-      },
-      {
-        "source": "/:path*",
-        "has": [
-          {
-            "type": "host",
-            "value": "www.houstondumpsterrental.shop"
-          }
-        ],
-        "destination": "https://houstondumpsterrental.shop/:path*",
-        "permanent": true
-      }
+ "config": {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "redirects": [
+   {
+    "source": "/:path*",
+    "has": [
+     {
+      "type": "host",
+      "value": "houstondumpsterrentalco.shop"
+     }
     ],
-    "rewrites": [
-      {
-        "source": "/booking",
-        "destination": "/booking.html"
-      }
+    "destination": "https://houstondumpsterrental.shop/:path*",
+    "permanent": true
+   },
+   {
+    "source": "/:path*",
+    "has": [
+     {
+      "type": "host",
+      "value": "www.houstondumpsterrentalco.shop"
+     }
     ],
-    "functions": {
-      "api/booking.mjs": {
-        "maxDuration": 30
-      }
-    }
-  },
-  "domains": [
-    {
-      "name": "www.houstondumpsterrental.shop",
-      "apexName": "houstondumpsterrental.shop",
-      "redirect": "houstondumpsterrental.shop",
-      "redirectStatusCode": 308,
-      "verified": true
-    },
-    {
-      "name": "houstondumpsterrental.shop",
-      "apexName": "houstondumpsterrental.shop",
-      "redirect": null,
-      "redirectStatusCode": null,
-      "verified": true
-    },
-    {
-      "name": "www.houstondumpsterrentalco.shop",
-      "apexName": "houstondumpsterrentalco.shop",
-      "redirect": "houstondumpsterrental.shop",
-      "redirectStatusCode": 308,
-      "verified": true
-    },
-    {
-      "name": "houstondumpsterrentalco.shop",
-      "apexName": "houstondumpsterrentalco.shop",
-      "redirect": "houstondumpsterrental.shop",
-      "redirectStatusCode": 308,
-      "verified": true
-    }
+    "destination": "https://houstondumpsterrental.shop/:path*",
+    "permanent": true
+   },
+   {
+    "source": "/:path*",
+    "has": [
+     {
+      "type": "host",
+      "value": "www.houstondumpsterrental.shop"
+     }
+    ],
+    "destination": "https://houstondumpsterrental.shop/:path*",
+    "permanent": true
+   }
   ],
-  "files": [
-    "/PHOTO-PACK-SOURCES.txt",
-    "/areas/cypress/index.html",
-    "/areas/index.html",
-    "/areas/katy/index.html",
-    "/areas/montrose/index.html",
-    "/areas/pearland/index.html",
-    "/areas/spring/index.html",
-    "/areas/sugar-land/index.html",
-    "/areas/the-heights/index.html",
-    "/areas/the-woodlands/index.html",
-    "/assets/container.svg",
-    "/assets/hero-dumpster.mp4",
-    "/assets/hero-poster.jpg",
-    "/assets/logo.svg",
-    "/booking.css",
-    "/booking.html",
-    "/booking.js",
-    "/commercial-dumpster-rental/index.html",
-    "/construction-dumpster-rental/index.html",
-    "/dumpster-sizes/index.html",
-    "/index.html",
-    "/residential-dumpster-rental/index.html",
-    "/robots.txt",
-    "/roll-off-dumpster-rental/index.html",
-    "/roofing-dumpster-rental/index.html",
-    "/services/index.html",
-    "/site-map/index.html",
-    "/site.js",
-    "/sitemap.css",
-    "/sitemap.xml",
-    "/sitemaps.xml",
-    "/style.css"
+  "rewrites": [
+   {
+    "source": "/booking",
+    "destination": "/booking.html"
+   }
+  ],
+  "functions": {
+   "api/booking.mjs": {
+    "maxDuration": 30
+   }
+  },
+  "headers": [
+   {
+    "source": "/(.*)",
+    "headers": [
+     {
+      "key": "Strict-Transport-Security",
+      "value": "max-age=31536000; includeSubDomains"
+     },
+     {
+      "key": "X-Content-Type-Options",
+      "value": "nosniff"
+     },
+     {
+      "key": "X-Frame-Options",
+      "value": "DENY"
+     },
+     {
+      "key": "Referrer-Policy",
+      "value": "strict-origin-when-cross-origin"
+     },
+     {
+      "key": "Content-Security-Policy",
+      "value": "default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+     }
+    ]
+   }
   ]
+ },
+ "domains": [
+  {
+   "name": "www.houstondumpsterrental.shop",
+   "apexName": "houstondumpsterrental.shop",
+   "redirect": "houstondumpsterrental.shop",
+   "redirectStatusCode": 308,
+   "verified": true
+  },
+  {
+   "name": "houstondumpsterrental.shop",
+   "apexName": "houstondumpsterrental.shop",
+   "redirect": null,
+   "redirectStatusCode": null,
+   "verified": true
+  },
+  {
+   "name": "www.houstondumpsterrentalco.shop",
+   "apexName": "houstondumpsterrentalco.shop",
+   "redirect": "houstondumpsterrental.shop",
+   "redirectStatusCode": 308,
+   "verified": true
+  },
+  {
+   "name": "houstondumpsterrentalco.shop",
+   "apexName": "houstondumpsterrentalco.shop",
+   "redirect": "houstondumpsterrental.shop",
+   "redirectStatusCode": 308,
+   "verified": true
+  }
+ ],
+ "files": [
+  "/PHOTO-PACK-SOURCES.txt",
+  "/about/index.html",
+  "/areas/cypress/index.html",
+  "/areas/index.html",
+  "/areas/katy/index.html",
+  "/areas/montrose/index.html",
+  "/areas/pearland/index.html",
+  "/areas/spring/index.html",
+  "/areas/sugar-land/index.html",
+  "/areas/the-heights/index.html",
+  "/areas/the-woodlands/index.html",
+  "/assets/container.svg",
+  "/assets/hero-dumpster.mp4",
+  "/assets/hero-poster.jpg",
+  "/assets/logo.svg",
+  "/blog/dumpster-rental-cost-factors/index.html",
+  "/blog/how-to-choose-a-dumpster-size/index.html",
+  "/blog/index.html",
+  "/blog/what-cannot-go-in-a-dumpster/index.html",
+  "/booking.css",
+  "/booking.html",
+  "/booking.js",
+  "/commercial-dumpster-rental/index.html",
+  "/construction-dumpster-rental/index.html",
+  "/contact/index.html",
+  "/dumpster-sizes/index.html",
+  "/faq/index.html",
+  "/gallery/index.html",
+  "/index.html",
+  "/llms.txt",
+  "/locations/houston/commercial-dumpster-rental-houston/index.html",
+  "/locations/houston/construction-dumpster-rental-houston/index.html",
+  "/locations/houston/index.html",
+  "/locations/houston/residential-dumpster-rental-houston/index.html",
+  "/locations/index.html",
+  "/locations/montrose/commercial-dumpster-rental-montrose/index.html",
+  "/locations/montrose/construction-dumpster-rental-montrose/index.html",
+  "/locations/montrose/index.html",
+  "/locations/montrose/residential-dumpster-rental-montrose/index.html",
+  "/locations/the-heights/commercial-dumpster-rental-the-heights/index.html",
+  "/locations/the-heights/construction-dumpster-rental-the-heights/index.html",
+  "/locations/the-heights/index.html",
+  "/locations/the-heights/residential-dumpster-rental-the-heights/index.html",
+  "/residential-dumpster-rental/index.html",
+  "/reviews/index.html",
+  "/robots.txt",
+  "/roll-off-dumpster-rental/index.html",
+  "/roofing-dumpster-rental/index.html",
+  "/services/index.html",
+  "/site-map/index.html",
+  "/site.js",
+  "/sitemap.css",
+  "/sitemap.xml",
+  "/sitemaps.xml",
+  "/style.css"
+ ]
 }
