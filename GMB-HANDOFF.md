@@ -2,7 +2,7 @@
 
 Outcome: owner-authorized Houston website launched with a video background hero, call CTAs, expanded service/area pages, accurate schema and styled sitemaps. Owner explicitly requests no booking link.
 
-Primary domain: https://houstondumpsterrentalco.shop
+Primary domain: https://houstondumpsterrental.shop (switched from houstondumpsterrentalco.shop, which now 308-redirects here)
 Fallback: https://houston-dumpster-rental-co.vercel.app
 GitHub: https://github.com/DaInfernalCoder/houston-dumpster-rental-co
 Vercel: https://vercel.com/dainfernalcoders-projects/houston-dumpster-rental-co
